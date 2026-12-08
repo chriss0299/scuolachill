@@ -54,7 +54,8 @@ raggiunto direttamente dal browser, la RLS è difesa in profondità e non la bar
   Alternativa scartata: vietare i segni (era la proposta iniziale), perché i docenti li usano.
 - **Navigazione**: tre aree con layout dedicati (`/direttore`, `/docente`, `/studente`),
   protette da route guard. Il frontend nasconde, non autorizza.
-- **Dispositivi**: verifiche su PC/tablet della scuola, tutto il resto da telefono. Solo
+- **Dispositivi**: verifiche sui dispositivi della scuola, cioè PC dei laboratori o iPad dati in
+  dotazione, anche in classe; tutto il resto da telefono. Solo
   l'area `/studente` richiede responsive serio.
 - **API esterna chiamata dal backend**: servizio email per credenziali di primo accesso e
   reset password, con fallimento gestito (retry + credenziali recuperabili dal Direttore).
@@ -251,3 +252,9 @@ scartati; «Svolgimento» ridefinito come tentativo dall'avvio alla consegna.
 per versione, perché il template lo richiede. Sostituisce la decisione precedente di toglierlo.
 L'intervista a uno studente reale non è stata fatta per mancanza di tempo: nel PRD resta quella
 simulata, dichiarata come tale.
+
+**Verifiche anche su iPad (9 ottobre 2026).** Confermata la decisione sui dispositivi: le
+verifiche si svolgono sui PC dei laboratori o sugli iPad che la scuola dà in dotazione, anche in
+classe. Nel PRD: ASS-02 lega il picco di 90 studenti al numero di dispositivi della scuola (oltre,
+vale NFR-09 fino a 180); ASS-03 e NFR-05 includono gli iPad con Safari; la ripresa dopo una caduta
+copre anche l'iPad in standby.

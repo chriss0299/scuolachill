@@ -8,13 +8,13 @@
 
 ## Storia
 
-**Come** studente, **voglio** svolgere la verifica al computer del laboratorio senza perdere
+**Come** studente, **voglio** svolgere la verifica sul PC del laboratorio o sull'iPad della scuola senza perdere
 le risposte se qualcosa si interrompe, **così da** essere valutato su quello che ho scritto
 davvero.
 
 ## Flusso
 
-1. In laboratorio lo studente accede e vede «Verifiche disponibili»: solo quelle con la
+1. Sul PC del laboratorio o sull'iPad della scuola lo studente accede e vede «Verifiche disponibili»: solo quelle con la
    finestra aperta per la sua classe.
 2. Avvia la verifica: domande, nell'ordine scelto per lui se il docente le ha mescolate, e tempo
    residuo, misurato dal sistema e già allungato se ha un piano personalizzato (FR-VER-02,
@@ -33,8 +33,8 @@ perso nulla.
 
 ## Scenari alternativi
 
-- Connessione che cade o PC che si spegne → ripresa dallo stesso punto, anche da un'altra
-  postazione, finché la finestra è aperta (FR-VER-03).
+- Connessione che cade, dispositivo che si spegne o iPad in standby → ripresa dallo stesso punto, anche da un altro
+  dispositivo della scuola, finché la finestra è aperta (FR-VER-03).
 - Tempo scaduto o finestra chiusa → consegna automatica dell'ultimo salvataggio (FR-VER-02).
 - Verifica aperta in una seconda scheda o su un altro dispositivo → la sessione precedente passa
   in sola lettura; lo svolgimento resta uno solo.
@@ -63,4 +63,4 @@ Gli AC della traccia restano validi. Aggiunti dal team:
 ## Note
 
 Con la credenziale di famiglia chiunque la conosca potrebbe svolgere la verifica al posto dello
-studente: la finestra aperta dal docente in laboratorio è la mitigazione principale (FR-AUT-01).
+studente: la finestra aperta dal docente a scuola è la mitigazione principale (FR-AUT-01).

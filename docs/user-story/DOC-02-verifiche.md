@@ -9,7 +9,7 @@
 ## Storia
 
 **Come** docente, **voglio** preparare verifiche con domande di più tipi, farle svolgere al
-computer in laboratorio e avere già corrette le domande chiuse, **così da** ridurre il tempo
+computer o sugli iPad della scuola e avere già corrette le domande chiuse, **così da** ridurre il tempo
 che oggi passo a correggere.
 
 ## Flusso
@@ -22,7 +22,7 @@ che oggi passo a correggere.
 3. Sceglie se mescolare l'ordine di domande e risposte per ogni studente (attivo di default,
    FR-VER-06); il tempo aggiuntivo degli studenti con piano personalizzato si applica da solo.
 4. La vede in anteprima come lo studente e la salva in bozza, modificabile liberamente.
-5. In laboratorio apre la finestra di svolgimento: solo gli studenti di quella classe la vedono.
+5. In laboratorio, o in classe con gli iPad, apre la finestra di svolgimento: solo gli studenti di quella classe la vedono.
 6. Durante lo svolgimento vede chi ha iniziato e chi ha consegnato, concede estensioni
    individuali e chiude la finestra.
 7. Alla chiusura le domande automatiche sono già corrette (FR-VER-04); il docente corregge

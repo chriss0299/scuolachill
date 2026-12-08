@@ -47,12 +47,12 @@ una verifica e la reimposta da solo in due minuti.
 
 - Credenziali errate → messaggio generico che non dice quale campo è sbagliato.
 - 5 errori in 15 minuti → blocco temporaneo di 15 minuti (ASS-52); la soglia non deve bloccare
-  gli altri studenti del laboratorio, che escono dalla stessa rete.
+  gli altri studenti in verifica, che escono dalla stessa rete della scuola.
 - Account disattivato → «Account non attivo, rivolgiti alla segreteria».
 - Sessione scaduta → nuovo login e ritorno alla pagina di partenza.
 - Email non arrivata, codice o link scaduti, servizio email fermo → il Direttore rigenera il
   codice e lo consegna stampato (FR-EXT-01).
-- Consegna di una verifica → la sessione si chiude, per proteggere i PC condivisi (ASS-51).
+- Consegna di una verifica → la sessione si chiude, per proteggere i dispositivi condivisi (ASS-51).
 
 ## Criteri di accettazione
 

@@ -34,9 +34,9 @@ diversi: carta, email personali, chiavette, chat. Il Direttore non ha una vista 
 docenti ricopiano gli stessi dati, le famiglie vedono i voti in ritardo. ScuolaChill raccoglie
 tutto in un unico posto, con tre ruoli e regole chiare su chi vede cosa.
 
-**Dal lato tecnico.** Un sistema unico, usabile dal browser di telefono e PC, in cui ogni
+**Dal lato tecnico.** Un sistema unico, usabile dal browser di telefono, tablet e PC, in cui ogni
 operazione passa da un solo punto di controllo centrale e i dati di minori sono protetti fin
-dalla progettazione (VIN-05). Regge il picco delle verifiche in laboratorio (ASS-02) dentro il
+dalla progettazione (VIN-05). Regge il picco delle verifiche a scuola (ASS-02) dentro il
 budget dei crediti per studenti (VIN-01).
 
 ### Cosa è incluso
@@ -99,7 +99,8 @@ Tutte le voci sono evoluzioni future, non promesse per la v1.
 ### La scuola che avete immaginato
 
 Un istituto tecnico statale di medie dimensioni in una città di provincia, cinque anni di corso.
-Le verifiche online si svolgono nei laboratori, sui PC della scuola collegati allo stesso Wi-Fi;
+Le verifiche online si svolgono a scuola, sui PC dei laboratori o sugli iPad che la scuola dà in
+dotazione, tutti collegati allo stesso Wi-Fi;
 per il resto studenti e famiglie usano il telefono, spesso in rete mobile. I docenti lavorano a
 casa o in sala docenti.
 
@@ -109,16 +110,16 @@ casa o in sala docenti.
 | Numero di docenti | ~50 (ASS-01) |
 | Numero di classi | 28, ~22 studenti per classe (ASS-01) |
 | Orario scolastico | 8:00-14:00, lunedì-venerdì, 6 ore da 60 minuti; due quadrimestri (ASS-12, ASS-17) |
-| Connettività | Wi-Fi condiviso nei laboratori; rete mobile personale altrove (NFR-05) |
-| Laboratori e picco | 4 laboratori da ~25 postazioni: ~90 studenti aprono una verifica nello stesso minuto; ~250 utenti attivi nell'ora di punta (ASS-02) |
+| Connettività | Wi-Fi scolastico condiviso in laboratori e classi; rete mobile personale altrove (NFR-05) |
+| Dispositivi per le verifiche e picco | PC dei 4 laboratori (~25 ciascuno) e iPad in dotazione: al massimo ~90 studenti aprono una verifica nello stesso minuto; ~250 utenti attivi nell'ora di punta (ASS-02) |
 
 ### Gli archetipi
 
 | ID | Archetipo | Contesto d'uso | Competenze digitali | Dispositivo principale | Frequenza d'uso |
 | --- | --- | --- | --- | --- | --- |
 | ARC-001 | Direttore: dirigente o delegato di segreteria, 45-60 anni (1-3 persone, ASS-04) | In ufficio; picco a settembre (account, classi, orario), poi supervisione e casi singoli | Medie: gestionali e fogli di calcolo | PC | Quotidiana a settembre, poi settimanale |
-| ARC-002 | Docente, 30-60 anni | Prepara a casa, apre e chiude le verifiche in laboratorio, corregge nel pomeriggio | Molto variabili | PC per preparare e correggere; telefono per consultare | Quotidiana |
-| ARC-003 | Studente, 14-19 anni, e la famiglia sulla stessa credenziale; i collaudatori hanno 14-15 anni | **Smartphone** in corridoio, sul bus, la sera; **PC del laboratorio solo per le verifiche** | Alte sul telefono, basse su file e password | Smartphone | Studente più volte al giorno; genitore settimanale |
+| ARC-002 | Docente, 30-60 anni | Prepara a casa, apre e chiude le verifiche in laboratorio o in classe con gli iPad, corregge nel pomeriggio | Molto variabili | PC per preparare e correggere; telefono per consultare | Quotidiana |
+| ARC-003 | Studente, 14-19 anni, e la famiglia sulla stessa credenziale; i collaudatori hanno 14-15 anni | **Smartphone** in corridoio, sul bus, la sera; **PC del laboratorio o iPad della scuola solo per le verifiche** | Alte sul telefono, basse su file e password | Smartphone | Studente più volte al giorno; genitore settimanale |
 
 ---
 
@@ -128,8 +129,8 @@ casa o in sala docenti.
 
 ScuolaChill è il posto unico della scuola per la didattica. Lei, Direttore, crea gli account,
 forma le classi, decide chi insegna cosa e compone l'orario; da una sola schermata vede come vanno
-classi e materie. I docenti caricano il materiale e fanno svolgere le verifiche al computer in
-laboratorio, dove le crocette si correggono da sole; decidono loro quando i voti diventano
+classi e materie. I docenti caricano il materiale e fanno svolgere le verifiche sui PC o sugli iPad
+della scuola, dove le crocette si correggono da sole; decidono loro quando i voti diventano
 visibili. Le famiglie, con un accesso per figlio, vedono dal telefono voti, compiti, note e
 orario. Nessuno vede quello che non lo riguarda.
 
@@ -172,7 +173,7 @@ trasferimento bloccato; classe con studenti → non eliminabile.
    prime due. Se la classe ha già una verifica quel giorno, il sistema lo avvisa (FR-VER-07).
 2. La vede in anteprima e la salva in bozza; di norma l'ordine di domande e risposte è mescolato
    per ogni studente (FR-VER-06).
-3. In laboratorio apre la finestra di svolgimento, segue chi ha consegnato, concede estensioni,
+3. In laboratorio, o in classe con gli iPad, apre la finestra di svolgimento, segue chi ha consegnato, concede estensioni,
    la chiude.
 4. Corregge aperte e formule, anche con punteggi parziali; il sistema converte la percentuale in
    voto con la tabella personale del docente (FR-VER-05) e nascono voti in bozza.
@@ -190,7 +191,7 @@ studente assente → nessun voto.
 
 **User flow**
 
-1. In laboratorio lo studente vede solo le verifiche con la finestra aperta per la sua classe.
+1. Sul PC del laboratorio o sull'iPad della scuola lo studente vede solo le verifiche con la finestra aperta per la sua classe.
 2. Avvia: domande e tempo residuo.
 3. Ogni risposta si salva da sola, con l'indicatore «salvato» (FR-VER-03).
 4. Consegna dopo un riepilogo e riceve una ricevuta; correzione e voto arrivano con la
@@ -200,7 +201,7 @@ studente assente → nessun voto.
 vede in meno di 2 s (NFR-01). Il Wi-Fi cade per un minuto: «non salvato, riconnessione», poi
 «salvato», nulla perso.
 
-**Scenari alternativi.** Connessione caduta o PC spento → ripresa anche da un'altra postazione
+**Scenari alternativi.** Connessione caduta, dispositivo spento o iPad in standby → ripresa anche da un altro dispositivo
 (FR-VER-03); tempo scaduto o finestra chiusa → consegna automatica (FR-VER-02); seconda scheda
 aperta → la prima passa in sola lettura; studente con piano personalizzato → il tempo
 aggiuntivo è già applicato, senza che i compagni lo vedano (FR-VER-06).
@@ -259,9 +260,10 @@ abbreviato: *Dato che* … → *quando* … → *allora* …. I criteri delle st
 
 > **FR-VER-03 · Connessione che cade durante una verifica** (collegato a *STU-02*)
 > Ogni risposta si salva pochi secondi dopo la modifica, con lo stato sempre visibile. Dopo una
-> caduta si riprende dallo stesso punto, anche da un altro PC, a finestra aperta. Uno svolgimento
+> caduta si riprende dallo stesso punto, anche da un altro dispositivo della scuola, a finestra aperta. Uno svolgimento
 > per studente: una seconda scheda mette in sola lettura la prima.
-> *Motivazione:* 25 PC sullo stesso Wi-Fi rendono probabili cadute brevi (NFR-04).
+> *Motivazione:* 25 dispositivi sullo stesso Wi-Fi rendono probabili cadute brevi, e un iPad può
+> andare in standby (NFR-04).
 
 > **FR-EXT-01 · Fallimento del servizio email** (collegato a *DIR-01*, *DIR-02*, *AUT-01*)
 > L'account nasce comunque; l'invio si ritenta più volte; lo stato è visibile nella scheda e
@@ -297,7 +299,7 @@ abbreviato: *Dato che* … → *quando* … → *allora* …. I criteri delle st
 > su indicazione del consiglio di classe e che si applica da solo a ogni verifica. Il sistema
 > conserva solo la percentuale, mai la diagnosi; la vedono il Direttore, i docenti della classe e
 > la famiglia, mai i compagni.
-> *Motivazione:* in laboratorio i PC sono vicini; la legge 170/2010 prevede il tempo aggiuntivo
+> *Motivazione:* in laboratorio e in classe i dispositivi sono vicini; la legge 170/2010 prevede il tempo aggiuntivo
 > come misura compensativa, e ricordarlo a mano a ogni verifica è fonte di errori.
 
 > **FR-VER-07 · Verifiche programmate** (collegato a *DOC-02*)
@@ -349,7 +351,7 @@ I requisiti trasversali della traccia sono NFR-12..16 (VIN-04); la scalabilità 
 | NFR-02 | Sicurezza | Ruolo controllato dal sistema su ogni operazione | 100% della matrice ruoli × operazioni; 0 accessi a dati altrui anche manipolando le richieste | Test automatici, prova di manomissione | tutte |
 | NFR-03 | Usabilità | Operazioni chiave senza aiuto | ≥ 90% dei collaudatori completa una verifica da solo e trova un voto entro 30 s | Osservazione al collaudo | STU-02, STU-03 |
 | NFR-04 | Disponibilità | Servizio attivo a scuola, nessun dato perso | ≥ 99,5% al mese, 7:30-14:30 lun-ven; 0 risposte e voti persi; copia giornaliera, ripristino ≤ 4 h | Monitoraggio esterno, prova di ripristino | STU-02, DOC-03 |
-| NFR-05 | Ambientale | Telefono in rete mobile, laboratorio su Wi-Fi condiviso | Usabile sui telefoni con lo schermo più stretto (360 pixel); prima schermata < 3 s in 4G; 25 PC sullo stesso Wi-Fi entro NFR-01 | Prova su telefono reale e in laboratorio (DIP-05) | STU-01..03 |
+| NFR-05 | Ambientale | Telefono in rete mobile; verifiche su PC e iPad con Wi-Fi condiviso | Usabile sui telefoni con lo schermo più stretto (360 pixel); prima schermata < 3 s in 4G; 25 dispositivi sullo stesso Wi-Fi entro NFR-01; verifica completa su iPad con Safari, in verticale e in orizzontale | Prova su telefono reale e in laboratorio (DIP-05) | STU-01..03 |
 | NFR-06 | Supporto | Operazioni ricorrenti senza il team | Il Direttore rigenera credenziali e riattiva account da solo; errori con codice citabile; guida di una pagina per ruolo | Revisione dei messaggi di errore | DIR-01, DIR-02, AUT-01 |
 | NFR-07 | Interazione | Interfaccia accessibile e coerente | WCAG 2.1 AA sulle schermate principali, verifica compresa: testo ingrandibile al 200% senza perdere funzioni, compatibile con la sintesi vocale (studenti con DSA); il colore non porta mai da solo l'informazione; tema chiaro e scuro | Controllo automatico e manuale | tutte |
 | NFR-08 | Conformità | GDPR per dati di minori | Solo dati necessari; conservazione definita (ASS-54); informativa al primo accesso; dati nello SEE | Checklist con il referente (DIP-02) | NOT-01, DIR-02, STU-02 |
@@ -392,8 +394,8 @@ tecnologiche»; gli altri ID mancanti sono stati tolti insieme alla messaggistic
 | ID | Assunzione | Cosa succede se è falsa |
 | --- | --- | --- |
 | ASS-01 | ~600 studenti, ~50 docenti, 28 classi, lezioni 8:00-14:00 lun-ven. | Si ricalcolano carico, NFR e costi. |
-| ASS-02 | Al massimo 4 classi in verifica insieme (~90 studenti nello stesso minuto); ~250 utenti nell'ora di punta. | Cambiano NFR-01, 10, 11 e il dimensionamento. |
-| ASS-03 | Le verifiche si svolgono solo in laboratorio, con il docente. | Da casa non si sa chi risponde con la credenziale di famiglia. |
+| ASS-02 | Al massimo 4 classi in verifica insieme (~90 studenti nello stesso minuto), perché tanti sono i dispositivi della scuola fra PC dei laboratori e iPad; ~250 utenti nell'ora di punta. | Cambiano NFR-01, 10, 11 e il dimensionamento; con più iPad e più classi insieme il sistema regge fino a 180 studenti (NFR-09). |
+| ASS-03 | Le verifiche si svolgono solo a scuola, con il docente presente, sui dispositivi della scuola: PC dei laboratori o iPad in dotazione. | Da casa non si sa chi risponde con la credenziale di famiglia. |
 | ASS-04 | *Da validare.* 1-3 Direttori con gli stessi permessi. | Permessi diversi richiedono un quarto ruolo (VIN-03). |
 | ASS-05 | *Da validare.* Il consenso al cambio classe si raccoglie per iscritto; il Direttore ne registra esito e data. | Un consenso nell'app dovrebbe impedire che il minore lo dia al posto del genitore. |
 | ASS-06 | *Da validare con il docente.* Nelle medie «+» vale +0,25 e «−» vale −0,25; la tabella predefinita, finché il docente non ne crea una, è lineare: 1 + 9 × percentuale, arrotondata al mezzo voto. | Con un valore diverso dei segni cambiano solo le medie, non i voti registrati. |
@@ -413,8 +415,8 @@ tecnologiche»; gli altri ID mancanti sono stati tolti insieme alla messaggistic
 | ASS-23 | *Da validare.* Il quadrimestre di un voto si ricava dalla data. | Il docente lo sceglie a mano. |
 | ASS-25 | *Da validare.* Un compito preparato fuori dall'orario di lezione resta in bozza e si pubblica alle 8:00 del giorno di scuola successivo, ricavato dal calendario dell'anno scolastico (inizio, fine, vacanze) che il Direttore inserisce a settembre. | Se la scuola applica la nota in modo più flessibile, basta togliere il vincolo. |
 | ASS-50 | *Da validare.* Si accede con un identificativo nella forma nome.cognome, generato dal sistema; l'email serve solo per codici e link. | Per i fratelli con la stessa email serve comunque un identificativo. |
-| ASS-51 | *Da validare.* Sessione fino alla chiusura del browser, 30 giorni con «Ricordami» (spento di default); chiusa alla consegna della verifica. | Rischi sui PC condivisi o accessi troppo frequenti. |
-| ASS-52 | *Da validare.* 5 errori in 15 minuti bloccano identificativo e rete per 15 minuti. | Soglie basse bloccano un laboratorio intero. |
+| ASS-51 | *Da validare.* Sessione fino alla chiusura del browser, 30 giorni con «Ricordami» (spento di default); chiusa alla consegna della verifica. | Rischi sui dispositivi condivisi o accessi troppo frequenti. |
+| ASS-52 | *Da validare.* 5 errori in 15 minuti bloccano identificativo e rete per 15 minuti. | Soglie basse bloccano un'intera classe in verifica. |
 | ASS-53 | *Da validare.* Codice di primo accesso 72 ore, link di reset 60 minuti, monouso; password di almeno 10 caratteri. | Più rigenerazioni o finestra di abuso più ampia. |
 | ASS-54 | *Da validare con il referente (DIP-02).* Note e risposte delle verifiche fino alla fine dell'anno successivo, account disattivati e registro delle operazioni sensibili (NFR-18) 1 anno. | Cambiano solo i parametri di cancellazione. |
 | ASS-55 | *Da validare.* Il Direttore usa anche un secondo fattore (app di autenticazione). | Il furto della sua password apre tutti gli account. |
@@ -441,7 +443,7 @@ tecnologiche»; gli altri ID mancanti sono stati tolti insieme alla messaggistic
 | DIP-02 | Referente protezione dati disponibile | Prima del collaudo | Christian Colonna |
 | DIP-03 | Classe del primo anno, Direttore, docente; consenso delle famiglie | Collaudo | Christian Colonna |
 | DIP-04 | Intervista a un ragazzo del primo anno | Consegna del PRD | Christian Colonna |
-| DIP-05 | Laboratorio da 25 postazioni per la prova reale | Test di carico (M7) | Christian Colonna |
+| DIP-05 | Laboratorio da 25 postazioni e una classe con gli iPad per la prova reale | Test di carico (M7) | Christian Colonna |
 | DIP-50 | Nomina dello sviluppatore a responsabile del trattamento; accordi con i fornitori; valutazione d'impatto | Prima dei dati reali | Christian Colonna con l'istituto |
 | DIP-51 | Indirizzi pubblici della rete scolastica (ASS-56) | Prova in laboratorio | Christian Colonna |
 
@@ -482,7 +484,7 @@ l'anno (ASS-21), i file di ~10 GB (ASS-10).
 | Operazione | Frequente? | Pesante? | Critica? | Note |
 | --- | --- | --- | --- | --- |
 | Login | Sì: ~1.000 al giorno, 90 in un minuto alle 9:00 | No | Sì | Tutti i login arrivano a Supabase Auth dal Worker: limite per IP da alzare (ASS-64) |
-| Apertura verifica | 4-8 classi al giorno | Media: 5 chiamate, 15-30 KB | **Sì** (NFR-01) | SPA già in cache nei laboratori (ASS-66) |
+| Apertura verifica | 4-8 classi al giorno | Media: 5 chiamate, 15-30 KB | **Sì** (NFR-01) | SPA già in cache sui dispositivi della scuola (ASS-66) |
 | Salvataggio risposte | ~120 per studente all'ora | Leggera | Sì (NFR-04, NFR-11) | Raffica alla riconnessione |
 | Consegna verifica | 90 nello stesso minuto | Media: transazione con correzione | Sì (NFR-11) | Stessa transazione per la consegna automatica |
 | Dashboard del Direttore | Poco: 1-3 utenti | **Sì**: aggregati su ~58.000 voti l'anno | No | Calcolata nel DB, mai nel Worker (VIN-30) |
@@ -527,7 +529,7 @@ porta il browser a interrogare il database o aggiunge un secondo backend.
 | ASS-62 | ~4 istruzioni SQL per richiesta. | Latenza più alta (~20 ms l'una). |
 | ASS-64 | Limiti per IP di Supabase Auth alzati a 200 in raffica e 600 ogni 5 min. | Alle 9:00 dal trentunesimo login: «troppe richieste». |
 | ASS-65 | Supabase Pro in produzione dal primo giorno con dati reali. | Niente backup e pausa dopo 7 giorni. |
-| ASS-66 | SPA ≤ 1 MB compressa e in cache; laboratorio ≥ 100 Mbit/s. | Senza cache l'apertura rischia NFR-01. |
+| ASS-66 | SPA ≤ 1 MB compressa e in cache; rete della scuola ≥ 100 Mbit/s. | Senza cache l'apertura rischia NFR-01. |
 | ASS-67 | CI su GitHub Actions; con un solo sviluppatore il rilascio in produzione richiede un'approvazione manuale esplicita dopo che tutti i controlli sono verdi. | Cambiano solo i file della pipeline; senza approvazione un errore arriva subito in produzione. |
 
 | ID | Vincolo tecnico | Da dove viene |
@@ -810,7 +812,7 @@ del trattamento (art. 28, DIP-50); i dati restano nell'UE. Minimizzazione: nient
 foto né indirizzi; dei piani personalizzati solo la percentuale di tempo aggiuntivo, mai la
 diagnosi; note individuali; nessuna messaggistica; operazioni sensibili
 registrate e consultabili dal Direttore (NFR-18); log senza dati personali; conservazione secondo ASS-54. Rischio della credenziale di
-famiglia: mitigato da finestra in laboratorio, sessione unica e rete della scuola (FR-VER-02,
+famiglia: mitigato da finestra aperta a scuola, sessione unica e rete della scuola (FR-VER-02,
 FR-VER-03, ASS-56).
 
 ### L'API esterna
@@ -970,7 +972,7 @@ Date stimate «se va tutto bene» per un solo sviluppatore, più ~25% di margine
 | Verifica con testo al 200% e sintesi vocale | Tutte le funzioni utilizzabili (NFR-07) | Prova manuale con lettore di schermo | M7 |
 | Estrazione del registro delle operazioni | < 5 min per un mese di dati (NFR-18) | Prova cronometrata | M7 |
 | Risposte e voti persi | 0 (NFR-04) | Confronto fra salvato e consegnato; Wi-Fi staccato a metà verifica | M7 e collaudo |
-| Apertura della verifica con 90 studenti | < 2 s per il 95% (NFR-01) | Test di carico, poi misura in laboratorio | M7 e collaudo |
+| Apertura della verifica con 90 studenti | < 2 s per il 95% (NFR-01) | Test di carico, poi misura a scuola su PC e iPad | M7 e collaudo |
 | Matrice ruoli × operazioni | 100% superata (NFR-02) | Test automatici a ogni rilascio | Da M3 |
 | Credenziali consegnate | ≥ 98% al primo invio, 100% recuperabili (FR-EXT-01) | Stati di invio registrati | Collaudo |
 | Disponibilità in orario scolastico | ≥ 99,5% (NFR-04) | Monitoraggio esterno | Collaudo |
